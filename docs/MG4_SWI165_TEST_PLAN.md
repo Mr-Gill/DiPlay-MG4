@@ -23,6 +23,7 @@ end, wait a few seconds, then copy it off.
 | A1 | Start the car, open DiPlay, wait for CarPlay | Picture within about 10 s | `AirPlay session active`, `first frame rendered` |
 | A2 | Check what's connected over Bluetooth on the iPhone | Car shows as CarPlay only, not as a Bluetooth audio or phone device | `A2DP sink release ... result=true`, `Hands-free release ... result=true` |
 | A3 | Wait 60 s | Still nothing on Bluetooth audio or phone | Any `hands-free reconnected ... releasing again` lines (fine if present: the watcher worked) |
+| A4 | Parked, save the hotspot details, select Car hotspot, switch the hotspot off and launch the app. Repeat with Connect while the hotspot is off. | Hotspot starts and CarPlay connects without a second tap. If refused, retry and car settings are available. Repeat in Wi-Fi Direct and check the car hotspot stays off. | `Car hotspot enabled=true` during connection. If blocked, check `Car hotspot: enabled=` in the report. |
 
 ## B. Music
 

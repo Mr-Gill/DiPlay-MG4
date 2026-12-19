@@ -1,4 +1,5 @@
 # Unreleased
+- **Car hotspot.** On supported MG4s, opening the app or tapping Connect in Car hotspot mode starts the saved hotspot and waits up to 12 seconds for Android to report it ready. If startup fails, you can retry or open car settings. Wi-Fi Direct leaves the car hotspot alone. Needs a car test (A4).
 
 # MG4CPlay 0.5.0 (SWI165 fork), 2026-11-25 (pre-release)
 

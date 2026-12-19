@@ -75,6 +75,14 @@ class Mg4SettingsPageTest {
         view!!.performClick()
     }
 
+    @Test fun experimentalFeaturesStartOff() {
+        assertEquals(null, AirPlayPersistence.loadClusterMap(activity))
+        assertEquals(AirPlayPersistence.LaneGuidance.OFF, AirPlayPersistence.loadClusterLanes(activity))
+        assertFalse(AirPlayPersistence.loadClusterSong(activity))
+        assertFalse(AirPlayPersistence.loadClusterAlbumArt(activity))
+        assertFalse(AirPlayPersistence.loadCarPlayWheel(activity))
+    }
+
     @Test fun everyCategoryAndPageBuilds() {
         SettingsCategory.entries.forEach { category ->
             page.open(category)
